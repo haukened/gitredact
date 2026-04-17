@@ -3,7 +3,7 @@ module gitredact
 go 1.26
 
 require (
-	github.com/go-git/go-git/v5 v5.17.2
+	github.com/go-git/go-git/v5 v5.18.0
 	github.com/urfave/cli/v3 v3.8.0
 )
 
